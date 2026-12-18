@@ -1,5 +1,9 @@
 # 家族カレンダー
 
+**ページのURL：https://shimuka517-web.github.io/family-calendar/**
+
+スマホのSafariでこのURLを開き、「ホーム画面に追加」して使います。
+
 夫婦で共有している Google カレンダー「家族」と、学校の勤務日（出勤する土日・平日の休み）を1つの画面で見るためのページです。
 Google Apps Script を使わず、ページから Google カレンダーを直接読み書きするので、上に警告の帯は出ません。
 
